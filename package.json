@@ -1,0 +1,24 @@
+{
+  "name": "genappicons",
+  "version": "1.0.0",
+  "description": "Generate iOS app icon sets from SVG files",
+  "type": "module",
+  "bin": {
+    "genappicons": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/cli.js"
+  },
+  "keywords": ["ios", "app-icon", "svg", "sharp"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "sharp": "^0.34.5"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.2",
+    "typescript": "^6.0.3"
+  }
+}

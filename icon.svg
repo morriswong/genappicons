@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="drawerGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f47930"/>
+      <stop offset="100%" stop-color="#e3641c"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1024" height="1024" fill="#F1EDE8"/>
+
+  <!-- Shelf symbol — minimal 3 slots + drawer -->
+  <!-- Slot 1 -->
+  <rect x="272" y="192" width="480" height="120" rx="16" fill="#FFFFFF" stroke="#D8D2CC" stroke-width="6"/>
+  <!-- Slot 2 -->
+  <rect x="272" y="352" width="480" height="120" rx="16" fill="#FFFFFF" stroke="#D8D2CC" stroke-width="6"/>
+  <!-- Slot 3 -->
+  <rect x="272" y="512" width="480" height="120" rx="16" fill="#FFFFFF" stroke="#D8D2CC" stroke-width="6"/>
+
+  <!-- Orange drawer -->
+  <rect x="272" y="672" width="480" height="160" rx="16" fill="url(#drawerGrad)"/>
+  <!-- Knob -->
+  <rect x="472" y="738" width="80" height="12" rx="6" fill="#FEFCFA" opacity="0.85"/>
+</svg>
